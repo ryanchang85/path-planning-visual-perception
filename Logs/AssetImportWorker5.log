@@ -1,0 +1,222 @@
+Using pre-set license
+Built from 'HEAD' branch; Version is '2022.1.20f1c1 (9358606d4cf7) revision 9656416'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.22621) 64bit Professional' Language: 'zh' Physical Memory: 65213 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.1.20f1c1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker5
+-projectPath
+F:/澜景实训zhangyan测试场景/丛台+赵苑 虚拟古迹复原 澜景测试案例zhangyan
+-logFile
+Logs/AssetImportWorker5.log
+-srvPort
+52205
+Successfully changed project path to: F:/澜景实训zhangyan测试场景/丛台+赵苑 虚拟古迹复原 澜景测试案例zhangyan
+F:/澜景实训zhangyan测试场景/丛台+赵苑 虚拟古迹复原 澜景测试案例zhangyan
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Refreshing native plugins compatible for Editor in 70.68 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.1.20f1c1 (9358606d4cf7)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.1.20f1c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path F:/澜景实训zhangyan测试场景/丛台+赵苑 虚拟古迹复原 澜景测试案例zhangyan/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4090 (ID=0x2684)
+    Vendor:   NVIDIA
+    VRAM:     24156 MB
+    Driver:   31.0.15.4665
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.1.20f1c1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.1.20f1c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.1.20f1c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56888
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.1.20f1c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006048 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 58.57 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.808 seconds
+Domain Reload Profiling:
+	ReloadAssembly (808ms)
+		BeginReloadAssembly (122ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (534ms)
+			LoadAssemblies (117ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (167ms)
+				TypeCache.Initialize (166ms)
+					TypeCache.ScanAssembly (164ms)
+				ResolveRequiredComponents (1ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (31ms)
+			SetupLoadedEditorAssemblies (270ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (8ms)
+				SetLoadedEditorAssemblies (7ms)
+				RefreshPlugins (59ms)
+				BeforeProcessingInitializeOnLoad (1ms)
+				ProcessInitializeOnLoadAttributes (146ms)
+				ProcessInitializeOnLoadMethodAttributes (48ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.005837 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 1.48 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.025 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1026ms)
+		BeginReloadAssembly (128ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (6ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (23ms)
+		EndReloadAssembly (777ms)
+			LoadAssemblies (77ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (250ms)
+				TypeCache.Initialize (245ms)
+					TypeCache.ScanAssembly (240ms)
+				ResolveRequiredComponents (6ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (54ms)
+			SetupLoadedEditorAssemblies (340ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (8ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (68ms)
+				ProcessInitializeOnLoadAttributes (217ms)
+				ProcessInitializeOnLoadMethodAttributes (30ms)
+				AfterProcessingInitializeOnLoad (9ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (8ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 1.89 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1928 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (439.1 KB). Loaded Objects now: 2434.
+Memory consumption went from 362.0 MB to 361.5 MB.
+Total: 16.941100 ms (FindLiveObjects: 0.349600 ms CreateObjectMapping: 2.935200 ms MarkObjects: 13.068500 ms  DeleteObjects: 0.585900 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 18218.444182 seconds.
+  path: Assets/参考 (1).png
+  artifactKey: Guid(d43af0ced880fbc459777536469f4ac2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/参考 (1).png using Guid(d43af0ced880fbc459777536469f4ac2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '70940eb5abead7a0ba5aea87d9207bc6') in 0.190855 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/参考 (6) 1.png
+  artifactKey: Guid(fa7783bbd7531d648a90ec770bfee721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/参考 (6) 1.png using Guid(fa7783bbd7531d648a90ec770bfee721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82d6cdd2919ae9a5fe16c8d8d675965c') in 0.018084 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/1.jpg
+  artifactKey: Guid(c49e2e8bb1dcb9a42bfc2b786826034d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/1.jpg using Guid(c49e2e8bb1dcb9a42bfc2b786826034d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8cda7dfcbef0bf832459fca0956a95a9') in 0.033283 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/cankao (1) 1.jpg
+  artifactKey: Guid(c1913c64d08a9af43be9a14efc7e34af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/cankao (1) 1.jpg using Guid(c1913c64d08a9af43be9a14efc7e34af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ba0ed53d25b177fb8a41a1026666d560') in 0.213831 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/New Wall.FBX
+  artifactKey: Guid(6c4b6e9fe43a2304ca33956153fd4bac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Wall.FBX using Guid(6c4b6e9fe43a2304ca33956153fd4bac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ddd11a1c57a001ba04306a7a05dc70b') in 0.567988 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/New Terrain 1.asset
+  artifactKey: Guid(d4780066d23bcd943bf799602ff54dea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Terrain 1.asset using Guid(d4780066d23bcd943bf799602ff54dea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '989eb81bbb15b5e3ad1ab23c3dc4b769') in 0.102538 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/参考 (6).png
+  artifactKey: Guid(a7d33eaa8a1123e479811f086f6f56ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/参考 (6).png using Guid(a7d33eaa8a1123e479811f086f6f56ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bc6a50fb715d59f2907cbd114977e782') in 0.015171 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/taijie 1法线.jpg
+  artifactKey: Guid(ccef92062d5be5f4fa0e096aefc7de55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/taijie 1法线.jpg using Guid(ccef92062d5be5f4fa0e096aefc7de55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9cda5239e06ff65e501bf38f4ab4a127') in 0.022611 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/wuyan.jpg
+  artifactKey: Guid(5a2e637a79039c54e81df474856ce2a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/wuyan.jpg using Guid(5a2e637a79039c54e81df474856ce2a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cc6045eac053c83c894a8456bb795e72') in 0.037788 seconds 
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
